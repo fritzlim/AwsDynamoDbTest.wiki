@@ -1,5 +1,5 @@
 ### Application Settings exception, Unable to store key CognitoIdentity:IdentityId:us-east-2:fc497215-b4e7-48f6-b4b4-ae4618026857, got error: Param
-To fix this error in iOS, adde the "Entitlements.plist" file under "Project properties > iOS Bundle Signing > Custom Entitlements".
+15 Mar 2018: To fix this error in iOS, adde the "Entitlements.plist" file under "Project properties > iOS Bundle Signing > Custom Entitlements".
 This is a workaround to fix this error:
 Application Settings exception, Unable to store key CognitoIdentity:IdentityId:us-east-2:fc497215-b4e7-48f6-b4b4-ae4618026857, got error: Param
 
