@@ -1,2 +1,2 @@
 ### Part 5. From Data Bindings to MVVM
-See https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm. 
+See https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm. Also see https://stackoverflow.com/questions/27460742/button-command-binding-doesnt-work-in-xamarin-forms.
